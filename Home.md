@@ -1,3 +1,4 @@
+<img width="1290" height="808" alt="image" src="https://github.com/user-attachments/assets/c908324d-8456-4f22-b582-cbf38f90a540" />
 # surfreport/{beachId}
 
 Returns information about surfing conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
